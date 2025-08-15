@@ -1,0 +1,27 @@
+# Modal LLM Service Dependencies
+# Production-ready LLM deployment on Modal's serverless platform
+
+# Core Modal and API Framework
+modal>=1.1.1
+fastapi>=0.116.1
+uvicorn>=0.35.0
+pydantic>=2.11.7
+
+# Machine Learning and Model Management
+huggingface_hub>=0.34.4
+llama-cpp-python>=0.3.15
+
+# HTTP Client for Examples
+requests>=2.32.4
+
+# Development and Testing (optional)
+pytest>=7.0.0
+black>=23.0.0
+isort>=5.12.0
+
+# Note: llama-cpp-python installation
+# For CPU optimization, install with:
+# pip install llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+#
+# For CUDA GPU support:
+# pip install llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cu121

@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+*.dist-info/
+build/
+dist/
+.pytest_cache/
+.coverage*
+
+# Virtual environments
+venv/
+.venv/
+.env
+.env.*
+
+# Editors/OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs and temp
+*.log
+logs/
+.tmp/
+
+# Node (safety)
+node_modules/
+
+# Modal / project-specific
+.modal/
+models/
+# Any local test artifacts
+local_*/
