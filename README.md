@@ -346,10 +346,6 @@ curl -X POST https://your-service.modal.run/load_model
 - **Container Settings**: Tune CPU allocation and scaling
 - **Prompt Engineering**: Optimize prompts for better responses
 
-## 📄 License
-
-[Your License Here]
-
 ## 🤝 Contributing
 
 1. Fork the repository
@@ -357,7 +353,3 @@ curl -X POST https://your-service.modal.run/load_model
 3. Make your changes
 4. Add tests and documentation
 5. Submit a pull request
-
----
-
-**Built with ❤️ using Modal's serverless platform**
